@@ -12,7 +12,7 @@ A máquina NAR2 utiliza palavras de 32 bits, que também é o tamanho da instru�
 
 ### Mnemônicos
 
-### Modo de Enderençamento
+### Modo de Endereçamento
 
 ## Especificações da máquina virtual implementada
 
