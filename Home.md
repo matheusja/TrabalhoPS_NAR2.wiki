@@ -10,10 +10,40 @@ A máquina NAR2 utiliza palavras de 32 bits, que também é o tamanho da instru�
 
 ### Registradores
 
+Existem 3 tipos de registradores na máquina:
+* O Program Counter(o PC, ou, em sérvio BN)
+* Um registrador Acumulador
+* 16 registradores índice(X0, X1, ... X15
+
 ### Mnemônicos
-
+* MUA - Carrega algo da memória para o acumulador
+* AUM - Carrega o dado do acumulador para algum endereço de memória
+* PIR - Carrega um valor ao registrador índice
+* SABF - Soma um valor ao acumulador
+* ODUF - Subtraí um valor do acumulador
+* MNOF - Multiplica um valor pelo acumulador
+* DELF - Divide o acumulador pelo parâmetro
+* PZAF - Inverte o sinal do acumulador
+* SAB - Soma um valor ao acumulador(ponto flutuante)
+* ODU - Subtraí um valor do acumulador(ponto flutuante)
+* MNO - Multiplica um valor ao acumulador(ponto flutuante)
+* DEL - Divide o acumulador por um valor(ponto flutuante)
+* PZA - Inverte o sinal do acumulador(ponto flutuante)
+* KON - E bit a bit, operar o acumulador com um valor
+* DIS - OU bit bit, operar o acumulador com um valor
+* NEG - NÃO bit a bit, operar o acumulador com um valor
+* POL - deslocar para a esquerda
+* POD - deslocar para a direita
+* NES - Desvia se o acumulador for negativo
+* BES - Desvio incondicional
+* NUS - Desvia se o acumulador for nulo
+* ZAR - Interrompe a execução
 ### Modo de Endereçamento
-
+Há 4 bits, independentes entre si, por padrão, se a instrução requer um dado, ele acessa a posição da memória definido pelo 16 bits finais da instrução, enquanto que, se a instrução for um desvio, ela irá utilizar diretamente os 16 bits finais. As flags são:
+* A primeira flag("P") determina se o valor no registrador índice "K"(determinado pelos bits 20 a 23 da instrução) será somado ao valor aos 16 bits finais; 
+* A segunda flag("R") determina se o valor no registrador contador de instruções("PC", ou, em sérvio, "BN") será somado aos 16 bits finais; É possível que seja somado os 16 bits finais, o valor no contador de instruções e o valor de um registrador índice ao mesmo tempo.
+* A terceira flag("I") determina se será feito endereçamento indireto multinível ou não.
+* A quarta flag("N") indica se será usado o diretamente o valor ou se será usado o valor nessa posição de memória. Não tem efeito se a instrução é um desvio.
 ## Especificações da máquina virtual implementada
 
 ### opcodes das instruções
