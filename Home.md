@@ -68,4 +68,5 @@ Há 4 bits, independentes entre si, por padrão, se a instrução requer um dado
 * POD  - 18 - 00010010
 * NES  - 19 - 00010011
 * BES  - 20 - 00010100
+* NUS  - 21 - 00010101 
 * ZAR  - 0  - 00000000
