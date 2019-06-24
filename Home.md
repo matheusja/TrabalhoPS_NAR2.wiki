@@ -65,6 +65,7 @@ Há 4 bits, independentes entre si, por padrão, se a instrução requer um dado
 * DIS  - 15 - 00001111
 * NEG  - 16 - 00010000
 * POL  - 17 - 00010001
-* NES  - 18 - 00010010
-* BES  - 19 - 00010011
+* POD  - 18 - 00010010
+* NES  - 19 - 00010011
+* BES  - 20 - 00010100
 * ZAR  - 0  - 00000000
